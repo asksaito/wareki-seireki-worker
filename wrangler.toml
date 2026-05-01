@@ -4,3 +4,11 @@ compatibility_date = "2024-09-23"
 
 # Set secrets with: wrangler secret put LINE_CHANNEL_SECRET
 #                   wrangler secret put LINE_CHANNEL_TOKEN
+
+[observability]
+  [observability.logs]
+  enabled = true
+  invocation_logs = true
+
+  [observability.traces]
+  enabled = false
